@@ -1,4 +1,57 @@
-.env_variables.json
-.DS_Store
-.env_shell.json
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Environment files
 .env
+.env.local
+.env.dev
+.env.*.local
+
+# Development files
+start-dev.sh
+package.json
+.turbo/
+
+# Logs
+*.log
+nca-toolkit.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated files
+media_processor_pb2.py
+media_processor_pb2_grpc.py
+generate_grpc.sh
+grpc_server.py
